@@ -31,6 +31,6 @@ described in the GOTM documentation. We now also provide the python script
 [plot_channel.py](https://raw.githubusercontent.com/gotm-model/cases/master/channel/plot_channel.py) 
 used to generate the figure for this GOTM scenario (you will find this plotting script
 also in the case directory).
-![alt](cases/img/channel.png)
+![alt](../cases/img/channel.png)
 Profiles of (a) velocity, (b) turbulent diffusivity of momentum, and (c) turbulent momentum flux for the Channel scenario after stationarity has been reached (in red: law-of-the-wall solution)
 
